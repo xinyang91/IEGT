@@ -12,6 +12,19 @@ Install a [CUDA-enabled build of PyTorch](https://pytorch.org/get-started/locall
 python -m pip install -r requirements.txt
 ```
 
+### Experiment environment
+
+The manuscript reports **PyTorch 1.13.1** and an **NVIDIA RTX 3060**. The original Python and CUDA versions and the exact versions of NumPy, SciPy, scikit-learn, Matplotlib, and einops have not been verified for the IEGT runs. The packages in `requirements.txt` are therefore listed without version pins. See [PyTorch previous versions](https://pytorch.org/get-started/previous-versions/) for installation instructions for PyTorch 1.13.1.
+
+To record the versions from the original training environment, activate that environment and run:
+
+```bash
+python --version
+python -m pip show torch numpy scipy scikit-learn matplotlib einops
+python -c "import torch; print(torch.version.cuda)"
+```
+
+
 ## Datasets
 
 Download the dataset archives from the [Datasets release](https://github.com/xinyang91/IEGT/releases/tag/datasets-v1) under **Assets**.
